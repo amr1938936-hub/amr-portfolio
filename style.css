@@ -151,3 +151,27 @@ nav ul li a:hover { color: var(--gold); }
 
 .reveal { opacity: 0; transform: translateY(40px); transition: 1s ease-out; }
 .reveal.active { opacity: 1; transform: translateY(0); }
+/* تنسيقات خاصة للموبايل */
+@media (max-width: 600px) {
+    .hero-content h1 {
+        font-size: 2rem; /* تصغير العنوان الرئيسي */
+    }
+    .hero-content p {
+        font-size: 0.9rem;
+        padding: 0 20px;
+    }
+    .grid-container {
+        grid-template-columns: 1fr; /* عرض مشروع واحد فقط في الصف الواحد */
+        padding: 0 10px;
+    }
+    .contact-wrapper {
+        grid-template-columns: 1fr; /* جعل معلومات التواصل تحت بعضها */
+        text-align: center;
+    }
+    nav {
+        padding: 15px 5%;
+    }
+    .logo {
+        font-size: 1.2rem;
+    }
+}
